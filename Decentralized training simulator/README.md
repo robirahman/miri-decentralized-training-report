@@ -15,11 +15,11 @@ This simulator estimates the feasibility and time-to-train for large language mo
 ## Usage
 
 ```bash
-python simulator.py --config configs/10e25_flop.yaml
+python simulator.py --config configs/10e25_flop.json
 ```
 
 ## Configuration
-Configurations are defined in YAML files. Key parameters include:
+Configurations are defined in JSON files. Key parameters include:
 *   **Model:** Parameter count, precision (FP16, FP8, INT4).
 *   **Hardware:** Node compute (FLOP/s), Memory (VRAM), Inter-node Bandwidth.
 *   **Algorithm:** Type (DiLoCo, DDP), Inner steps, Compression ratio.
